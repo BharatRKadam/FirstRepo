@@ -1,1 +1,2 @@
 I am performing merge operation here
+THIS is a fetch operation
